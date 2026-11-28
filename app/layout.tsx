@@ -1,5 +1,7 @@
 import { Space_Grotesk, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
+import Cursor from "@/components/ui/Cursor";
+import Walker from "@/components/ui/Walker";
 
 const spaceGrotesk = Space_Grotesk({
   subsets: ["latin"],
@@ -12,8 +14,16 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata = {
-  title: "Muhammad Hashiq | Data Analyst",
-  description: "Portfolio of Muhammad Hashiq",
+  title: "Muhammad Hashiq | Data & Business Analyst",
+  description: "Portfolio of Muhammad Hashiq, a Data & Business Analyst specializing in SQL, Python, and Power BI.",
+  openGraph: {
+    title: "Muhammad Hashiq | Data & Business Analyst",
+    description: "I turn complex data into actionable business insights.",
+    url: "https://your-vercel-url.vercel.app", // Update this when deployed
+    siteName: "Muhammad Hashiq",
+    locale: "en_US",
+    type: "website",
+  },
 };
 
 export default function RootLayout({
@@ -23,7 +33,11 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" className={`${spaceGrotesk.variable} ${jetbrainsMono.variable}`}>
-      <body>{children}</body>
+      <body>
+        <Cursor />
+        <Walker /> {/* Add this */}
+        {children}
+      </body>
     </html>
   );
 }

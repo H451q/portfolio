@@ -12,7 +12,20 @@ export default function About() {
           <p>
             I focus on delivering high-quality projects, bridging the gap between design and development, and ensuring that user needs are always at the forefront of every decision.
           </p>
-          <p>Here are a few technologies I've been working with recently:</p>
+          
+          {/* RESUME BUTTON GOES HERE */}
+          <div className="pt-2">
+            <a 
+            href="/resume/resume.pdf" 
+            target="_blank" 
+            rel="noreferrer"
+            className="mono inline-flex min-h-[44px] items-center bg-[var(--highlight)] px-6 text-sm font-bold text-black hover:opacity-80 transition-opacity"
+            >
+            Download Resume
+            </a>
+          </div>
+
+          <p className="pt-4">Here are a few technologies I've been working with recently:</p>
           <ul className="grid grid-cols-2 gap-2 mt-4 mono text-sm">
             <li>▹ TypeScript</li>
             <li>▹ React</li>
